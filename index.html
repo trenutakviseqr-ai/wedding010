@@ -267,7 +267,7 @@ loadGallery();
 
 /* LOAD GALLERY */
 async function loadGallery(){
-const { data } = await client.storage.from("photos").list("", {limit:100});
+const { data } = await client.storage.from("photos").list("", {limit:10000});
 const gallery = document.getElementById("gallery");
 gallery.innerHTML = "";
 images = [];
